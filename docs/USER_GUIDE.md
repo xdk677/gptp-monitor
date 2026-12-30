@@ -85,7 +85,8 @@ window stops the capture thread and Npcap session.
 
 ## 9. Sharing
 
-Share the complete `GPTPSyncMonitor-v1.0.0` directory or the generated ZIP.
-Recipients must install Npcap separately. Source code is retained in the
-source ZIP for future upgrades.
+Share `GPTPSyncMonitor-v1.1.0-complete.zip` when the recipient needs both the
+Windows program and complete source code. Use the Windows ZIP for end users
+who only need the executable, or the source ZIP for developers. Recipients
+must install Npcap separately.
 

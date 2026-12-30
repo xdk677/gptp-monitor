@@ -1,6 +1,6 @@
-# GPTPSyncMonitor v1.0.0 Verification
+# GPTPSyncMonitor v1.1.0 Verification
 
-Verified on 2026-11-20 on Windows 10 x64 with Python 3.14 and Npcap
+Verified on 2026-12-30 on Windows 10 x64 with Python 3.14 and Npcap
 1.x installed.
 
 ## gPTP clockClass reliability
@@ -19,7 +19,7 @@ Verified on 2026-11-20 on Windows 10 x64 with Python 3.14 and Npcap
 ## Automated tests
 
 ```text
-133 tests collected; full suite passed
+134 tests passed
 ```
 
 Offscreen GUI smoke:
@@ -33,11 +33,10 @@ Result: exit code `0`.
 ## Built EXE
 
 - Path: `GPTPSyncMonitor.exe`
-- Size: `7,691,474` bytes
-- File version: `1.0.0.0`
-- Product version: `1.0.0`
+- File version: `1.1.0.0`
+- Product version: `1.1.0`
 - Offscreen smoke from the release directory: exit code `0`
-- Visible launch: process responding, window title `GPTPSyncMonitor 1.0.0`
+- Visible launch: process responding, window title `GPTPSyncMonitor 1.1.0`
 
 The EXE and release-document hashes are recorded in the generated
 `SHA256SUMS.txt`.
@@ -48,11 +47,12 @@ The Windows and source ZIP SHA256 values are generated for each build and
 recorded alongside the release files. Verify them with:
 
 ```powershell
-Get-FileHash release\GPTPSyncMonitor-v1.0.0-windows-x64.zip -Algorithm SHA256
-Get-FileHash release\GPTPSyncMonitor-v1.0.0-source.zip -Algorithm SHA256
+Get-FileHash release\GPTPSyncMonitor-v1.1.0-windows-x64.zip -Algorithm SHA256
+Get-FileHash release\GPTPSyncMonitor-v1.1.0-source.zip -Algorithm SHA256
+Get-FileHash release\GPTPSyncMonitor-v1.1.0-complete.zip -Algorithm SHA256
 ```
 
-Source ZIP entries: 37. No `build/`, `dist/`, `release/`, `__pycache__`,
+Source ZIP entries: 40. No `build/`, `dist/`, `release/`, `__pycache__`,
 `.pyc`, `.pytest_cache`, virtual environment or egg-info entries were present.
 The extracted source ZIP was installed and its full test suite passed.
 

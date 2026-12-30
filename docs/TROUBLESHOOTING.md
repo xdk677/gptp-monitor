@@ -30,7 +30,7 @@ If the peer does not implement a responder, only raw offset is available.
 ## Pdelay always times out
 
 Capture EtherType `0x88F7` and inspect PdelayReq/PdelayResp. Some devices use
-a 54-byte PdelayReq format. Version 1.0.0 probes standard and extended
+a 54-byte PdelayReq format. GPTPSyncMonitor probes standard and extended
 formats automatically and locks the first successful format.
 
 ## Wrong offset of about 37 seconds

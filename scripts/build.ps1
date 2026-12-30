@@ -97,6 +97,15 @@ try {
     Compress-WithRetry -Path (Join-Path $sourceStage "*") -DestinationPath $sourceZip
     Remove-ProjectPath $sourceStage
 
+    $completeZip = Join-Path $releaseRoot "$releaseName-complete.zip"
+    $completeStage = Join-Path $root ".complete-stage"
+    Remove-ProjectPath $completeStage
+    New-Item -ItemType Directory -Force -Path $completeStage | Out-Null
+    Copy-Item $releaseDir (Join-Path $completeStage "Release") -Recurse -Force
+    Expand-Archive -LiteralPath $sourceZip -DestinationPath (Join-Path $completeStage "Source") -Force
+    Compress-WithRetry -Path (Join-Path $completeStage "*") -DestinationPath $completeZip
+    Remove-ProjectPath $completeStage
+
     $hashLines = @()
     Get-ChildItem -File $releaseDir | Sort-Object Name | ForEach-Object {
         $hash = (Get-FileHash -Algorithm SHA256 -LiteralPath $_.FullName).Hash.ToLower()
@@ -107,6 +116,7 @@ try {
     Write-Host "Release directory: $releaseDir"
     Write-Host "Windows ZIP: $windowsZip"
     Write-Host "Source ZIP: $sourceZip"
+    Write-Host "Complete ZIP: $completeZip"
 }
 finally {
     Pop-Location

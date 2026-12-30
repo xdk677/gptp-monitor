@@ -1,4 +1,4 @@
-# GPTPSyncMonitor 1.0.0
+# GPTPSyncMonitor 1.1.0
 
 GPTPSyncMonitor is a Windows desktop tool for operating a software gPTP
 Master and analyzing an external gPTP Master as a Slave. It supports IEEE
@@ -25,7 +25,7 @@ The release does not redistribute the Npcap installer.
 
 ## EXE quick start
 
-1. Extract `GPTPSyncMonitor-v1.0.0-windows-x64.zip`.
+1. Extract `GPTPSyncMonitor-v1.1.0-windows-x64.zip`.
 2. Install Npcap if it is not already installed.
 3. Run `GPTPSyncMonitor.exe`.
 4. Select the Ethernet adapter connected to the gPTP network.
@@ -56,7 +56,11 @@ pwsh -NoProfile -File scripts/build.ps1
 ```
 
 The release script runs tests, builds the PyInstaller one-directory package,
-creates the Windows ZIP and source ZIP, and writes SHA256 checksums.
+creates the Windows ZIP, source ZIP and all-in-one complete ZIP, and writes
+SHA256 checksums.
+
+For sharing with users who need both an executable and upgradable source,
+use `GPTPSyncMonitor-v1.1.0-complete.zip`.
 
 ## Documentation
 
